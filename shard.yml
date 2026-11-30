@@ -1,0 +1,22 @@
+name: mumorpuger
+version: 0.1.0
+
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
+
+targets:
+  mumorpuger:
+    main: src/mumorpuger.cr
+
+crystal: 0.28.0
+
+license: MIT
+
+dependencies:
+  garnet-engine:
+    path: ../engine
+
+  garnet-graphics-stb:
+    path: ../graphics-stb
+  garnet-platform-glfw:
+    path: ../platform-glfw
